@@ -19,6 +19,10 @@ library:
   js:
     js/mobile-menu.behaviors.js: {}
     js/modal-windows.behaviors.js: {}
+  dependencies:
+    - core/drupal
+    - core/drupalSettings
+    - core/jquery
 
 sidebar-menu:
   version: 1.x
@@ -97,6 +101,7 @@ accordion:
     js/accordion.behaviors.js: {}
   dependencies:
     - core/drupal
+    - core/drupalSettings
     - core/jquery
     - core/once
 
